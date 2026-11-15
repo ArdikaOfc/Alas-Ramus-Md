@@ -28,7 +28,7 @@ Dibuat dengan ❤️ oleh **[ArdikaOfc](https://github.com/ArdikaOfc)**
 
 * **Website Official**: [ardikastore.ct.ws](https://ardikastore.ct.ws/)
 * **WhatsApp Owner**: [Contact Owner (+62 831-1586-2272)](https://wa.me/6283115862272)
-* **Grup WhatsApp**: [Gabung Grup WhatsApp](https://chat.whatsapp.com/EaRrgHUqb6p2G2XajDqAsY)
+* **Grup WhatsApp**: [Gabung Grup WhatsApp](https://chat.whatsapp.com/G4ubHrvmb8b3FCSbnCYVlp)
 * **Saluran WhatsApp**: [Ikuti Saluran Official](https://whatsapp.com/channel/0029VaF9C4zId7nOTFF8ZK0v)
 
 ---
