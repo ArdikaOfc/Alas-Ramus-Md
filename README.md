@@ -87,7 +87,7 @@ Jika ingin menjalankan bot langsung dari HP Android menggunakan Termux:
 
 ```bash
 pkg update && pkg upgrade -y
-pkg install git -y && plg install nodejs -y && plg install ffmpeg -y
+pkg install git -y && pkg install nodejs -y && pkg install ffmpeg -y
 git clone https://github.com/ArdikaOfc/Alas-Ramus-MD.git
 cd Alas-Ramus-MD
 npm install
