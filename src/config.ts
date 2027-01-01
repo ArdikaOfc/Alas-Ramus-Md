@@ -4,6 +4,7 @@ export const config = {
     ownerName: 'ᴿꜰ᭄༺ArdikaOfcོ ×፝֟͜×༻',
     packname: 'ᴹᴿ᭄༺RamusBotོ - MDོ ×፝֟͜×༻',
     author: '© ᴿꜰ᭄༺ArdikaOfcོ ×፝֟͜×༻',
+    premium: '6283115862272',
     ownerLid: '',
     prefix: '.', 
     prefixes: ['.', '#', '!', '?', '/'], 
@@ -23,7 +24,7 @@ export const config = {
     debug: false,
     sessionFolder: '',
     autoRead: true,
-    autoTyping: true
+    autoTyping: true,
     sambutan: {
         aktif: true,
         keGrup: true,
